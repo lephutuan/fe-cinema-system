@@ -82,8 +82,8 @@
                                 <div class="col-md-4">
                                     <img :src="value.hinh_anh" alt="..." class="card-img "
                                         style="height: 180px; object-fit: cover;">
-                                </div>
-                                <div class="col-md-8">
+                                    </div>
+                                    <div class="col-md-8">
                                     <div class="card-body">
                                         <h5 class="card-title">{{ value.ten_dich_vu }}</h5>
                                         <p class="card-text">{{ value.mo_ta }}</p>

@@ -280,7 +280,7 @@ export default {
     methods: {
         loadData() {
             axios
-                .get(apiUrl('client/trang-chu/get-data'))
+                .get(apiUrl('/client/trang-chu/get-data'))
                 .then((res) => {
                     this.list_phim = res.data.data_phim;
                     this.list_bv = res.data.data_bv;
